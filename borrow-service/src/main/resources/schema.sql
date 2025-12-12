@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS borrows (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    book_id BIGINT NOT NULL,
+    username VARCHAR(255) NOT NULL,
+    borrow_date TIMESTAMP NOT NULL,
+    due_date TIMESTAMP NOT NULL,
+    return_date TIMESTAMP,
+    status VARCHAR(50) NOT NULL
+);
